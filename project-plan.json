@@ -1,0 +1,127 @@
+{
+  "slug": "event-qr-management",
+  "title": "Event QR Management",
+  "category": "dotnet-api",
+  "difficulty": "large",
+  "period": "2025-Q4",
+  "estimatedCommits": 18,
+  "description": "QR-based attendee check-in system for events.",
+  "features": [
+    "Excel attendee import",
+    "QR token generation",
+    "Scan operation",
+    "Daily usage control",
+    "Scan logs",
+    "Attendee search"
+  ],
+  "commits": [
+    {
+      "number": 1,
+      "type": "chore",
+      "title": "initialize project structure",
+      "commitMessage": "chore: initialize project structure"
+    },
+    {
+      "number": 2,
+      "type": "feat",
+      "title": "add core domain model",
+      "commitMessage": "feat: add core domain model"
+    },
+    {
+      "number": 3,
+      "type": "feat",
+      "title": "configure persistence or state layer",
+      "commitMessage": "feat: configure persistence or state layer"
+    },
+    {
+      "number": 4,
+      "type": "feat",
+      "title": "implement main workflow",
+      "commitMessage": "feat: implement main workflow"
+    },
+    {
+      "number": 5,
+      "type": "feat",
+      "title": "add public interface",
+      "commitMessage": "feat: add public interface"
+    },
+    {
+      "number": 6,
+      "type": "test",
+      "title": "add automated coverage",
+      "commitMessage": "test: add automated coverage"
+    },
+    {
+      "number": 7,
+      "type": "docs",
+      "title": "add installation and usage documentation",
+      "commitMessage": "docs: add installation and usage documentation"
+    },
+    {
+      "number": 8,
+      "type": "ci",
+      "title": "add build and test workflow",
+      "commitMessage": "ci: add build and test workflow"
+    },
+    {
+      "number": 9,
+      "type": "feat",
+      "title": "add validation rules for scan operation",
+      "commitMessage": "feat: add validation rules for scan operation"
+    },
+    {
+      "number": 10,
+      "type": "feat",
+      "title": "add reporting view for daily usage control",
+      "commitMessage": "feat: add reporting view for daily usage control"
+    },
+    {
+      "number": 11,
+      "type": "feat",
+      "title": "add export or integration support for scan logs",
+      "commitMessage": "feat: add export or integration support for scan logs"
+    },
+    {
+      "number": 12,
+      "type": "refactor",
+      "title": "improve service boundaries for attendee search",
+      "commitMessage": "refactor: improve service boundaries for attendee search"
+    },
+    {
+      "number": 13,
+      "type": "fix",
+      "title": "handle edge cases for excel attendee import",
+      "commitMessage": "fix: handle edge cases for excel attendee import"
+    },
+    {
+      "number": 14,
+      "type": "perf",
+      "title": "improve query or request performance for qr token generation",
+      "commitMessage": "perf: improve query or request performance for qr token generation"
+    },
+    {
+      "number": 15,
+      "type": "test",
+      "title": "add integration tests for scan operation",
+      "commitMessage": "test: add integration tests for scan operation"
+    },
+    {
+      "number": 16,
+      "type": "docs",
+      "title": "document architecture decisions for daily usage control",
+      "commitMessage": "docs: document architecture decisions for daily usage control"
+    },
+    {
+      "number": 17,
+      "type": "chore",
+      "title": "add sample data for scan logs",
+      "commitMessage": "chore: add sample data for scan logs"
+    },
+    {
+      "number": 18,
+      "type": "feat",
+      "title": "add audit logging for attendee search",
+      "commitMessage": "feat: add audit logging for attendee search"
+    }
+  ]
+}
