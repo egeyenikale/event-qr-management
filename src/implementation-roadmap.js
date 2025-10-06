@@ -13,3 +13,8 @@ export const stage3 = {
   "date": "2025-09-25",
   "message": "feat: configure persistence or state layer"
 };
+
+export const stage4 = {
+  "date": "2025-10-06",
+  "message": "feat: implement main workflow"
+};
