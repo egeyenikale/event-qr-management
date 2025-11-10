@@ -36,3 +36,7 @@ ci: add build and test workflow
 
 feat: add validation rules for scan operation
 
+## 2025-11-10 - Stage 10
+
+feat: add reporting view for daily usage control
+
