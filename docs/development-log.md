@@ -40,3 +40,7 @@ feat: add validation rules for scan operation
 
 feat: add reporting view for daily usage control
 
+## 2025-11-19 - Stage 11
+
+feat: add export or integration support for scan logs
+

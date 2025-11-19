@@ -48,3 +48,8 @@ export const stage10 = {
   "date": "2025-11-10",
   "message": "feat: add reporting view for daily usage control"
 };
+
+export const stage11 = {
+  "date": "2025-11-19",
+  "message": "feat: add export or integration support for scan logs"
+};
