@@ -68,3 +68,8 @@ export const stage14 = {
   "date": "2025-11-19",
   "message": "perf: improve query or request performance for qr token generation"
 };
+
+export const stage15 = {
+  "date": "2025-11-19",
+  "message": "test: add integration tests for scan operation"
+};

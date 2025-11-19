@@ -56,3 +56,7 @@ fix: handle edge cases for excel attendee import
 
 perf: improve query or request performance for qr token generation
 
+## 2025-11-19 - Stage 15
+
+test: add integration tests for scan operation
+
