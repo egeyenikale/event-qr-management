@@ -48,3 +48,7 @@ feat: add export or integration support for scan logs
 
 refactor: improve service boundaries for attendee search
 
+## 2025-11-19 - Stage 13
+
+fix: handle edge cases for excel attendee import
+

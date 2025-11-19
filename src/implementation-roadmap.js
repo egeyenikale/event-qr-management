@@ -58,3 +58,8 @@ export const stage12 = {
   "date": "2025-11-19",
   "message": "refactor: improve service boundaries for attendee search"
 };
+
+export const stage13 = {
+  "date": "2025-11-19",
+  "message": "fix: handle edge cases for excel attendee import"
+};
