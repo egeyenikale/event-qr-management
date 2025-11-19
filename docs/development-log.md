@@ -52,3 +52,7 @@ refactor: improve service boundaries for attendee search
 
 fix: handle edge cases for excel attendee import
 
+## 2025-11-19 - Stage 14
+
+perf: improve query or request performance for qr token generation
+
