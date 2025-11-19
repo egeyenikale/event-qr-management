@@ -53,3 +53,8 @@ export const stage11 = {
   "date": "2025-11-19",
   "message": "feat: add export or integration support for scan logs"
 };
+
+export const stage12 = {
+  "date": "2025-11-19",
+  "message": "refactor: improve service boundaries for attendee search"
+};

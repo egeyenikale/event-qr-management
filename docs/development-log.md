@@ -44,3 +44,7 @@ feat: add reporting view for daily usage control
 
 feat: add export or integration support for scan logs
 
+## 2025-11-19 - Stage 12
+
+refactor: improve service boundaries for attendee search
+
