@@ -60,3 +60,7 @@ perf: improve query or request performance for qr token generation
 
 test: add integration tests for scan operation
 
+## 2025-11-21 - Stage 16
+
+docs: document architecture decisions for daily usage control
+
