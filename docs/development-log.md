@@ -64,3 +64,7 @@ test: add integration tests for scan operation
 
 docs: document architecture decisions for daily usage control
 
+## 2025-11-26 - Stage 17
+
+chore: add sample data for scan logs
+

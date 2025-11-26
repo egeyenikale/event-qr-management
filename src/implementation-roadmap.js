@@ -78,3 +78,8 @@ export const stage16 = {
   "date": "2025-11-21",
   "message": "docs: document architecture decisions for daily usage control"
 };
+
+export const stage17 = {
+  "date": "2025-11-26",
+  "message": "chore: add sample data for scan logs"
+};
