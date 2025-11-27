@@ -83,3 +83,8 @@ export const stage17 = {
   "date": "2025-11-26",
   "message": "chore: add sample data for scan logs"
 };
+
+export const stage18 = {
+  "date": "2025-11-27",
+  "message": "feat: add audit logging for attendee search"
+};

@@ -68,3 +68,7 @@ docs: document architecture decisions for daily usage control
 
 chore: add sample data for scan logs
 
+## 2025-11-27 - Stage 18
+
+feat: add audit logging for attendee search
+
